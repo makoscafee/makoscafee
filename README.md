@@ -1,6 +1,6 @@
-### Hi there 👋
+### Hi 👋
 ---
-I will write something meaningful here I promise 😄
+I'm a tinkerer: I take things apart, build new ones, and occasionally break them along the way.
 
 <!--
 **makoscafee/makoscafee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
